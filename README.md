@@ -195,6 +195,14 @@ ccgo支持Codex、Claude Code、OpenClaw、Hermes、Cherry Studio 等模型。�
 
 ## 中性
 
+### [Morse](https://trymorse.ai/inference?src=gh-relayapi)
+> 本条由 Morse 团队成员提交（利益相关，请读者自行判断），欢迎维护者实测后调整位置或删改。
+
+Morse（Watermark Labs, Inc.，美国）是一个私密的推理 API：一个 Key 通过 OpenAI 兼容接口和 Anthropic 原生接口调用 80 多个开源权重模型，包括 DeepSeek、Kimi、Qwen、GLM、混元、MiMo 的无审查（去拒答）版本，New API、One API、Sub2API 都可以作为上游接入。每个请求都在零数据保留条款下处理，部分模型运行在可验证的硬件安全区（TEE）里。各模型价格和上下文在[模型页](https://trymorse.ai/inference/models)公开，按量计费、没有月费。
+
+目前用银行卡预充值；接入文档见 [trymorse.ai/inference/docs](https://trymorse.ai/inference/docs)。
+
+
 ### [aigocode.com](https://www.hvoyai.com/relaySite?id=39782&name=AlGoCode&source=git)
 aigocode是一个口碑还不错的APIKEY网站, 目前没有发现用低价模型代替高级模型的情况. 我自己用的这段时间稳定性还行. 模型方面只有Claude, GPT和 Gemini，网站支持月卡套餐. 目前最低的套餐是4周399人民币, 也就是100人民币每周, 对应的额度是110元每周. 算是不便宜的. 稳定性偶尔会有波动.
 
