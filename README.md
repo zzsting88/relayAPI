@@ -120,11 +120,11 @@ ToolCode是2025年12月上线的站点，主打GPT系列和Claude系列，也支
 站内充值现在还有优惠，企业客户还可单独联系客户获取独家优惠，均支持退款。综合性价比很不错。
 
 ### [724codes](https://www.hvoyai.com/relaySite?target=https%3A%2F%2F724codes.com%2Fregister%3Faff%3D7SGTNPPKK7T3&name=724codes&source=git)
-724codes支持GPT、Claude、Gemini等模型，GPT和Claude有不同分组可以选择。
+724codes这个站主打GPT模型，也支持Claude、Gemini等模型，不同使用场景有不同分组可以选用。
 
-Claude的“满血现签 | 企业级号池”分组，Opus 5.6是¥6(进)30(出)/一百万Token；GPT的“满缓原生不降智 - 企业 | 免费Fast”分组，GPT 6.3 Astra是¥0.4(进)2(出)/一百万Token，GPT 6.2 Sol是¥0.1(进)0.5(出)/一百万Token。
+他们GPT的“满缓原生不降智 - 企业 | 免费Fast”分组价格很优惠，GPT 6.3 Astra是¥0.4(进)2(出)/一百万Token，GPT 6.2 Sol是¥0.1(进)0.5(出)/一百万Token。
 
-平时用来写代码、做日常对话的用户，可以先小额测试自己的实际场景，再决定是否长期使用。
+平时用来写代码、做日常对话的用户，可以先小额测试自己的实际场景，用着还不错再决定是否长期使用。
 
 ### [词易](https://www.hvoyai.com/relaySite?id=40001&name=%E8%AF%8D%E6%98%93&source=git)
 
