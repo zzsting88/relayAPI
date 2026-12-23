@@ -77,6 +77,17 @@ Claude分组选择也比较丰富，提供稳定组、微注组和顶级组，�
 
 需要用多模型、又想更加方便不跑多家中转站的用户，可以去他家看看。
 
+### [AIpipe](https://www.hvoyai.com/relaySite?target=https%3A%2F%2Faipipe.pro%2F&name=AIpipe&source=git)
+AIpipe支持GPT、Claude、Gemini、Grok、DeepSeek等主流模型，也有GPT Image等图片模型，平时既要编程又有生图需求的，可以在这家一起用。标准渠道的Opus 5.5价格约为¥1.31(进)6.53(出)/一百万Token，GPT 6.2 Astra约为¥1.63(进)8.16(出)/一百万Token，GPT 6 Astra约为¥2.04(进)10.2(出)/一百万Token，GPT 6.2 Sol约为¥0.408(进)2.04(出)/一百万Token，DeepSeek V4.1 Flash约为¥0.7(进)2.8(出)/一百万Token。
+
+这个站提供逐笔用量、延迟和费用记录，也有Codex、Claude Code等工具的配置指引，接入和核对成本比较方便，可以先拿常用模型小额测试一下。
+
+### [灵珑AI](https://www.hvoyai.com/relaySite?id=40851&name=%E7%81%B5%E7%8F%91AI&source=git)
+
+这家主打自建GPT Pro号池，目前有GPT-Fast和GPT-Ultrafast企业专线等分组。Claude Ccmax满血微注入分组的Opus 5.5是¥5.2(进)26(出)/一百万Token；GPT-Fast-90缓存-高tps分组的GPT 6.2 Astra是¥1.2(进)6(出)/一百万Token，GPT 6 Astra是¥1.5(进)7.5(出)/一百万Token，GPT 6.2 Sol是¥0.3(进)1.5(出)/一百万Token；国模-官转分组的DeepSeek V4.1 Flash是¥1(进)4(出)/一百万Token。
+
+对号池和线路有要求的，可以把Fast组与企业专线组分别测一下，再决定用哪个。
+
 ### [灵算](https://www.hvoyai.com/relaySite?id=39980&name=%E7%81%B5%E7%AE%97&source=git)
 灵算这个站我自己试了一段时间后感觉还挺适合开发者直接拿来干活的，GPT 系列价格挺有优势的，目前有特惠分组，和vip不降智分组能过鹈鹕自行车测试等等特色分组。实际用下来，稳定性方面我也比较满意，接口响应比较稳。
 
@@ -90,11 +101,6 @@ Claude分组选择也比较丰富，提供稳定组、微注组和顶级组，�
 9527code是2025年12月就成立的一家站点，稳定性和真实性方面的口碑不错，号称是若发现模型降级、套壳或掺水，经核实，假一赔十。去试了一下售后流程，客服响应很快，用起来比较省心。
 
 价格的话，除了按量计费，还提供月套餐，月套餐倍率更低；他们也经常举办用户互动方面活动，还时常给新/老用户推出活动专属福利、特惠分组、赠送额度，对于追求稳定性并计划长期使用的用户会更加划算。可以关注一下这家站的公告和平台活动，赶上的时候还挺合适的。
-
-### [AIpipe](https://www.hvoyai.com/relaySite?target=https%3A%2F%2Faipipe.pro%2F&name=AIpipe&source=git)
-AIpipe支持GPT、Claude、Gemini、Grok、DeepSeek等主流模型，也有GPT Image等图片模型，平时既要编程又有生图需求的，可以在这家一起用。标准渠道的Opus 5.5价格约为¥1.31(进)6.53(出)/一百万Token，GPT 6.2 Astra约为¥1.63(进)8.16(出)/一百万Token，GPT 6 Astra约为¥2.04(进)10.2(出)/一百万Token，GPT 6.2 Sol约为¥0.408(进)2.04(出)/一百万Token，DeepSeek V4.1 Flash约为¥0.7(进)2.8(出)/一百万Token。
-
-这个站提供逐笔用量、延迟和费用记录，也有Codex、Claude Code等工具的配置指引，接入和核对成本比较方便，可以先拿常用模型小额测试一下。
 
 ### [速蹬](https://www.hvoyai.com/relaySite?target=https%3A%2F%2Fsudeng.cc%2Fregister&name=%E9%80%9F%E8%B9%AC&source=git)
 这个站支持 OpenAI、Claude等主流模型，提供文本对话、代码生成、图像生成及多模态能力。
@@ -120,12 +126,6 @@ ToolCode是2025年12月上线的站点，主打GPT系列和Claude系列，也支
 追求卓越的客户还提供了科研不降智分组，多一个选择。
 
 站内充值现在还有优惠，企业客户还可单独联系客户获取独家优惠，均支持退款。综合性价比很不错。
-
-### [灵珑AI](https://www.hvoyai.com/relaySite?id=40851&name=%E7%81%B5%E7%8F%91AI&source=git)
-
-这家主打自建GPT Pro号池，目前有GPT-Fast和GPT-Ultrafast企业专线等分组。Claude Ccmax满血微注入分组的Opus 5.5是¥5.2(进)26(出)/一百万Token；GPT-Fast-90缓存-高tps分组的GPT 6.2 Astra是¥1.2(进)6(出)/一百万Token，GPT 6 Astra是¥1.5(进)7.5(出)/一百万Token，GPT 6.2 Sol是¥0.3(进)1.5(出)/一百万Token；国模-官转分组的DeepSeek V4.1 Flash是¥1(进)4(出)/一百万Token。
-
-对号池和线路有要求的，可以把Fast组与企业专线组分别测一下，再决定用哪个。
 
 ### [词易](https://www.hvoyai.com/relaySite?id=40001&name=%E8%AF%8D%E6%98%93&source=git)
 
